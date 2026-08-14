@@ -1,4 +1,5 @@
 import img from './assets/img.jpg'
+import HelloWorld from './components/HelloWorld';
 
 
 const App = () => {
@@ -29,6 +30,7 @@ function potencia(base,expoente){
      <p>A multiplicaçao dos numeros é: {multiplicar(5,5)}</p>
      <p>A potencia do Numero é:{potencia(2,3)}</p>
      <img src={img}alt="game" width={600}></img>
+     <HelloWorld/>
     
     </>
   )
